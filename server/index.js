@@ -8,7 +8,7 @@ const app = express();
 
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://your-project.vercel.app',
+  'https://tts-app-one-drab.vercel.app',
 ];
 
 app.use(cors({
