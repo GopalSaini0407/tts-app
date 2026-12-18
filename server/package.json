@@ -6,8 +6,10 @@
     "start": "node index.js"
   },
   "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "cors": "^2.8.5",
     "express": "^4.21.0",
+    "fluent-ffmpeg": "^2.1.3",
     "hinglishify": "^1.0.0",
     "msedge-tts": "^2.1.1"
   }

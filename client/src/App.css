@@ -3,7 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
-/* body color */
+
 body {
   background: linear-gradient(135deg, #f0f4ff 0%, #e8eeff 100%);
   min-height: 100vh;
@@ -20,7 +20,7 @@ body {
 
 .container {
   width: 100%;
-  max-width: 781px;
+  max-width: 780px;
   background: #ffffff;
   border-radius: 20px;
   padding: 2.5rem 2rem;
