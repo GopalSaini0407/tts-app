@@ -1,6 +1,9 @@
 import { useState, useRef, useEffect } from 'react';
 import './App.css';
 
+// Yahan Render ka backend URL hardcode karo
+const API_URL = 'https://tts-app-backend-uc6p.onrender.com';
+
 function App() {
   const [text, setText] = useState('');
   const [language, setLanguage] = useState('hi');
@@ -16,7 +19,7 @@ function App() {
   const audioRef = useRef(null);
 
   useEffect(() => {
-    fetch('/api/bgm-list')
+    fetch(`${API_URL}/api/bgm-list`)
       .then(r => r.json())
       .then(data => setBgmList(data.files || []))
       .catch(() => {});
@@ -40,7 +43,7 @@ function App() {
       setAudioUrl(null);
     }
     try {
-      const response = await fetch('/api/tts', {
+      const response = await fetch(`${API_URL}/api/tts`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
